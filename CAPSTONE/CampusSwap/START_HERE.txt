@@ -1,0 +1,20 @@
+CAMPUSSWAP — START HERE
+
+Database: MongoDB Community Server + Mongoose (not MySQL)
+
+1. Start MongoDB Community Server.
+2. Open backend folder in PowerShell:
+   npm install
+   Copy-Item .env.example .env
+   Edit .env and set JWT_SECRET to a random string of 32+ characters.
+   npm run dev
+3. Open a second PowerShell in frontend folder:
+   npm install
+   Copy-Item .env.example .env
+   npm run dev
+4. Open http://localhost:5173
+
+Optional demo data (backend terminal): npm run seed
+Demo login: demo@campusswap.local / Student123!
+
+See README.md for full setup, API documentation, admin setup and troubleshooting.
